@@ -1,0 +1,4 @@
+- [ValueType Class](https://msdn.microsoft.com/en-us/library/system.valuetype.aspx)
+- [Детали реализации стека — часть первая](http://habrahabr.ru/post/221861/)
+- [Детали реализации стека — часть вторая](http://habrahabr.ru/post/221915/)
+- [References are not addresses](https://blogs.msdn.microsoft.com/ericlippert/2009/02/17/references-are-not-addresses/)
