@@ -1,0 +1,2 @@
+- [Руководство по ASP.NET Web API 2](http://metanit.com/sharp/aspnet_webapi/index.php)
+- [Build a Single Page Application (SPA) with ASP.NET Web API and Angular.js](http://www.asp.net/web-api/overview/getting-started-with-aspnet-web-api/build-a-single-page-application-(spa)-with-aspnet-web-api-and-angularjs)
