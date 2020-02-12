@@ -1,0 +1,4 @@
+- [Pro Git](http://git-scm.com/book/ru/v1)
+- [Интеграция Git с Visual Studio 2012 после установки обновления Update 2](http://codehint.ru/articles/2013-04-24_git_visual_studio_2012_update_2/2)
+- [Git и GitHub - что это и зачем нужно?](https://www.youtube.com/watch?v=-6gIeL2gs7I)
+- [Use Visual Studio and Team Foundation Server with Git](https://msdn.microsoft.com/Library/vs/alm/Code/git/overview)
