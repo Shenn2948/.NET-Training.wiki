@@ -1,0 +1,2 @@
+- [Возможности Visual Studio 2015](https://www.visualstudio.com/ru-ru/news/vs2015-vs.aspx)
+- [Релиз Visual Studio 2015 и .NET 4.6](https://habrahabr.ru/company/microsoft/blog/263217/)
