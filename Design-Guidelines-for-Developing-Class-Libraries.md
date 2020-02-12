@@ -1,0 +1,3 @@
+- [Руководство по разработке библиотек классов](https://msdn.microsoft.com/ru-ru/library/vstudio/ms229042(v=vs.100).aspx)
+- [Правила и рекомендации по переопределению GetHashCode](http://blogs.msdn.com/b/ruericlippert/archive/2011/03/20/guidelines-and-rules-for-gethashcode.aspx)
+- [Откуда растут руки у GetHashCode в .NET](http://habrahabr.ru/post/188038/)
