@@ -1,0 +1,5 @@
+- [Repository pattern, done right](http://blog.gauffin.org/2013/01/repository-pattern-done-right/)
+- [Generic Repository and Unit of Work Pattern, Entity Framework, Unit Testing, Autofac IoC Container and ASP.NET MVC [Part 1]](http://techbrij.com/generic-repository-unit-of-work-entity-framework-unit-testing-asp-net-mvc)
+- [Generic Repository and Unit of Work Pattern, Entity Framework, Unit Testing, Autofac IoC Container and ASP.NET MVC [Part 2]](http://techbrij.com/autofac-ioc-container-asp-net-mvc-di)
+- [Generic Repository and Unit of Work Pattern, Entity Framework, Unit Testing, Autofac IoC Container and ASP.NET MVC [Part 3]](http://techbrij.com/unit-testing-asp-net-mvc-controller-service)
+- [Generic Repository and Unit of Work Pattern, Entity Framework, Unit Testing, Autofac IoC Container and ASP.NET MVC [Part 4]](http://techbrij.com/generic-repository-unit-testing-ioc-di-asp-net-mvc)
