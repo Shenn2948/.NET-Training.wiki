@@ -1,0 +1,7 @@
+- [Что нового в C# 6.0?](https://www.youtube.com/watch?v=oD4vxuPYpPk)
+- [New Language Features in C# 6](https://github.com/dotnet/roslyn/wiki/New-Language-Features-in-C%23-6)
+- [C# : How C# 6.0 Simplifies, Clarifies and Condenses Your Code] (https://msdn.microsoft.com/en-us/magazine/dn879355.aspx)
+- [.NET Foundation](https://github.com/dotnet)
+- [Getting Started with C#](https://github.com/dotnet/training-tutorials/blob/master/content/csharp/getting-started/README.md)
+- [What’s New in C# 7.0](https://blogs.msdn.microsoft.com/dotnet/2016/08/24/whats-new-in-csharp-7-0/)
+- [Разработка → Новшества C# 7](https://habrahabr.ru/post/280978/)
