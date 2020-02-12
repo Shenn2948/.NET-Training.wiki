@@ -1,0 +1,6 @@
+- [METANIT.COM. Маршрутизация](http://metanit.com/sharp/mvc5/6.1.php)
+- [ASP.NET MVC 4 в действии. Джеффри Палермо. Маршрутизация и управление URL-адресами](http://smarly.net/asp-net-mvc-4-in-action/working-with-asp-net-mvc/controlling-urls-with-routing)
+- [ASP.NET MVC 4. Адам Фриман. Маршрутизация](http://smarly.net/pro-asp-net-mvc-4/asp-net-mvc-4-in-detail/url-routing)
+- [ASP.NET MVC Framework с примерами на C# для профессионалов. Стивен Сандерсон](http://www.williamspublishing.com/Books/978-5-8459-1609-9.html)
+- [Reference Source. Routing](http://referencesource.microsoft.com/#System.Web/Routing/UrlRoutingModule.cs)
+- [https://github.com/ASP-NET-MVC/aspnetwebstack/tree/master/src/System.Web.Mvc/Routing](https://github.com/ASP-NET-MVC/aspnetwebstack/tree/master/src/System.Web.Mvc/Routing)
