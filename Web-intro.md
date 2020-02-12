@@ -1,0 +1,2 @@
+- [Что на самом деле происходит, когда пользователь вбивает в браузер адрес google.com](https://habrahabr.ru/company/htmlacademy/blog/254825/)
+- [ДВА ПЕРЕХВАТЧИКА: HTTPMODULE И HTTPHANDLERS](http://www.cyberguru.ru/microsoft-net/asp-net/aspnet-interceptors-httpmodule-httphandlers.html)
